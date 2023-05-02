@@ -1,5 +1,5 @@
-Sl.no | Questions | Answers                | Function   | Objective    | Constraints   |
-------|------------|----------------------|------------|--------------|---------------|
+Sl.no |  Questions | Answers                |Function   | Objective    |  Constraints   |
+------|------------|------------------------|-----------|--------------|----------------|
 1|What should be the size of the marbles used? |
 2|How should the product looks like? |
 3|What is the budget for the product? |
