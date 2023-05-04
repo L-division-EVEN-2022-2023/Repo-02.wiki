@@ -12,6 +12,7 @@ Sl.no |  Questions | Answers                |Function   | Objective    |  Constr
 10| What measures can be taken to retain the child's attention? |the machine should stop after 20 mins for retaining their concentration without exhausting their mind.  ||yes|
 
 PROBLEM DEFINITION VERSION 1
+(USING FUNCTION,OBJECTIVE,CONSTRAINTS)
 
 Marble run machines should be safe and aesthetically pleasing, with dimensions around 1ft*1.5ft*2ft and a price point of fewer than 5000 rupees. They should run on both one and multiple marbles and be water-resistant. The complexity of the machine can impact the level of fun and engagement it offers, with more complex designs potentially providing greater satisfaction for those who enjoy building and experimenting. Additionally, marble-run machines can help children understand physics concepts. Moreover, it should improve the child's concentration and help engage the physically disabled children.
 
